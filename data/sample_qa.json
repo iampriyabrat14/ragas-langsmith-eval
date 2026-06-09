@@ -1,0 +1,47 @@
+[
+  {
+    "question": "What is RAG in the context of LLMs?",
+    "answer": "RAG stands for Retrieval-Augmented Generation. It is a technique where an LLM retrieves relevant documents from an external knowledge base before generating an answer, improving factual accuracy.",
+    "contexts": [
+      "Retrieval-Augmented Generation (RAG) is a framework that combines a retrieval system with a language model. The retrieval system fetches relevant documents from a knowledge base, and the language model uses these documents to generate an accurate response.",
+      "RAG was introduced to address the hallucination problem in large language models by grounding responses in retrieved factual documents."
+    ],
+    "ground_truth": "RAG (Retrieval-Augmented Generation) is a technique where relevant documents are retrieved from a knowledge base and provided as context to an LLM to generate more accurate, grounded answers."
+  },
+  {
+    "question": "What is RAGAS used for?",
+    "answer": "RAGAS is a framework to evaluate RAG pipelines using metrics like faithfulness, answer relevancy, context precision, and context recall.",
+    "contexts": [
+      "RAGAS (Retrieval Augmented Generation Assessment) is an open-source framework designed to evaluate RAG pipelines without requiring human-annotated labels.",
+      "RAGAS provides metrics such as faithfulness, answer relevancy, context precision, and context recall to measure the quality of a RAG system end-to-end."
+    ],
+    "ground_truth": "RAGAS is an evaluation framework for RAG pipelines that provides reference-free metrics to assess the quality of both the retrieval and generation components."
+  },
+  {
+    "question": "What is LangSmith?",
+    "answer": "LangSmith is a platform by LangChain for debugging, tracing, testing, and monitoring LLM applications.",
+    "contexts": [
+      "LangSmith is a developer platform built by LangChain that provides tools for tracing LLM application calls, creating evaluation datasets, running experiments, and monitoring production performance.",
+      "With LangSmith, developers can inspect every LLM call, chain, and agent step, making it easier to debug and improve AI applications."
+    ],
+    "ground_truth": "LangSmith is a platform by LangChain for tracing, evaluating, and monitoring LLM applications, offering tools for debugging and experiment comparison."
+  },
+  {
+    "question": "What is faithfulness in RAGAS?",
+    "answer": "Faithfulness measures whether the generated answer is factually consistent with the retrieved context.",
+    "contexts": [
+      "Faithfulness in RAGAS measures the factual consistency of the generated answer with respect to the given context. A high faithfulness score means the answer does not contain information that contradicts or goes beyond what is stated in the context.",
+      "RAGAS calculates faithfulness by checking how many claims in the answer can be directly inferred from the retrieved context."
+    ],
+    "ground_truth": "Faithfulness in RAGAS measures how factually consistent the generated answer is with the provided context. It ensures the LLM does not hallucinate information beyond what the retrieved documents state."
+  },
+  {
+    "question": "What is context recall in RAGAS?",
+    "answer": "Context recall measures how much of the ground truth information is covered by the retrieved contexts.",
+    "contexts": [
+      "Context recall in RAGAS evaluates whether the retrieved context contains all the information needed to answer the question correctly, by comparing it with the ground truth answer.",
+      "A high context recall score means the retriever successfully fetched documents containing the relevant information present in the ground truth."
+    ],
+    "ground_truth": "Context recall measures the extent to which the retrieved context covers the information present in the ground truth answer, indicating the retriever's completeness."
+  }
+]

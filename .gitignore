@@ -1,0 +1,9 @@
+venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+data/ragas_results.csv
+data/latency_chart.png
+.DS_Store
